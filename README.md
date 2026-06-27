@@ -93,7 +93,7 @@ LUXIA_BASE_URL=https://bridge.luxiacloud.com/luxia/v1
 
 The trained checkpoint is not included in GitHub because of file size.
 
-Download the model from your shared Google Drive link :
+Download the model from this Google Drive link :
 https://drive.google.com/drive/folders/1yUmkSuftzK8DA0bjt7-aq28I8xT812Uh?usp=drive_link
 
 ### 3. Start the API server
